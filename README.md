@@ -1,6 +1,6 @@
-# Build CI React
+# Lib Publish Test
 
-A desktop and Android app built with [Tauri v2](https://v2.tauri.app/) and a react frontend.
+A desktop and Android app built with [Tauri v2](https://v2.tauri.app/) and a vanilla frontend.
 
 ## Project layout
 

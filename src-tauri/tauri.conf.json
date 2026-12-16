@@ -1,8 +1,8 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
-  "productName": "Build CI React",
+  "productName": "Lib Publish Test",
   "version": "0.1.0",
-  "identifier": "com.example.buildcireact",
+  "identifier": "com.example.libpublishtest",
   "build": {
     "beforeDevCommand": "npm run dev",
     "devUrl": "http://localhost:1420",
@@ -13,7 +13,7 @@
     "windows": [
       {
         "label": "main",
-        "title": "Build CI React",
+        "title": "Lib Publish Test",
         "width": 800,
         "height": 600,
         "resizable": true

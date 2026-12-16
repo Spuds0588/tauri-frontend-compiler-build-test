@@ -2,5 +2,5 @@
 #![cfg_attr(not(debug_assertions), windows_subsystem = "windows")]
 
 fn main() {
-    build_ci_react_lib::run();
+    lib_publish_test_lib::run();
 }
